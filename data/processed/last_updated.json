@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-12",
   "tables": {
-    "nhsn_admissions": 5541,
-    "respnet_rates": 19211,
+    "nhsn_admissions": 5709,
+    "respnet_rates": 19268,
     "places_chronic": 23648
   }
 }
