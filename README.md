@@ -86,3 +86,9 @@ GitHub Actions CI/CD — all on real, messy, real-world public-health data.
   year present in the source.
 - This is an analytics portfolio project, not medical advice and not a clinical
   tool.
+
+## Author
+
+Suguna Garmidi — Data Analyst / BI Analyst
+Portfolio: https://glistening-pure-space-folio.base44.app/
+LinkedIn: https://www.linkedin.com/in/s6g7
