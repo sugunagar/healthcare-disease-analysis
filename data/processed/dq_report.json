@@ -1,6 +1,6 @@
 {
   "nhsn_admissions": {
-    "rows": 5709,
+    "rows": 5877,
     "columns": [
       "state",
       "week_ending",
@@ -17,10 +17,10 @@
     },
     "duplicate_rows": 0,
     "date_min": "2026-04-18 00:00:00",
-    "date_max": "2026-12-05 00:00:00"
+    "date_max": "2026-12-12 00:00:00"
   },
   "respnet_rates": {
-    "rows": 19268,
+    "rows": 19325,
     "columns": [
       "surveillance_network",
       "season",
@@ -51,10 +51,10 @@
     },
     "duplicate_rows": 0,
     "date_min": "2018-10-06 00:00:00",
-    "date_max": "2026-12-05 00:00:00"
+    "date_max": "2026-12-12 00:00:00"
   },
   "places_chronic": {
-    "rows": 23648,
+    "rows": 23647,
     "columns": [
       "state",
       "stateabbr",
