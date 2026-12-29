@@ -1,6 +1,6 @@
 {
   "nhsn_admissions": {
-    "rows": 5877,
+    "rows": 6042,
     "columns": [
       "state",
       "week_ending",
@@ -17,7 +17,7 @@
     },
     "duplicate_rows": 0,
     "date_min": "2026-04-18 00:00:00",
-    "date_max": "2026-12-12 00:00:00"
+    "date_max": "2026-12-19 00:00:00"
   },
   "respnet_rates": {
     "rows": 19382,
